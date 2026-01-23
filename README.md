@@ -108,3 +108,16 @@ python app.py
 
 ## License  
 This project is **open-source** and available under the **MIT License**.  
+
+## Project Structure
+
+```
+app.py           -> Gradio interface and Ollama API call
+modelfile        -> Ollama model definition and system prompt
+requirements.txt -> Python dependencies (gradio, requests)
+README.md        -> setup instructions
+```
+
+## Additional Documentation
+
+Detailed guides live in the [`docs/`](docs) folder - start with `docs/SETUP.md` for local development, `docs/ARCHITECTURE.md` for the codebase overview and `docs/TROUBLESHOOTING.md` if something does not work as expected.
